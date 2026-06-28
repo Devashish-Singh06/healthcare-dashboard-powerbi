@@ -6,6 +6,12 @@ The Healthcare Analytics Dashboard is an interactive Power BI solution developed
 
 ---
 
+## 📸 Dashboard Snapshot
+
+![Healthcare Dashboard](Healthcare_Dashboard.jpeg)
+
+---
+
 ## 🎯 Objectives
 
 * Monitor patient admissions and recovery rates.
@@ -143,12 +149,6 @@ The dataset contains healthcare records and operational data, including:
 * Admission trends were analyzed to understand patient inflow patterns.
 * Average length of stay was examined to evaluate healthcare efficiency.
 * Key healthcare metrics supported data-driven decision-making.
-
----
-
-## 📸 Dashboard Preview
-
-![Healthcare Dashboard](Healthcare_Dashboard.jpeg)
 
 ---
 
